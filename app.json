@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Milzull",
+    "slug": "milzull-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "48.0.0",
+    "extra": {
+      "SUPABASE_URL": "https://dhnkkdhjpeuhrfcvrdyf.supabase.co",
+      "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRobmtrZGhqcGV1aHJmY3ZyZHlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM3MzMxODQsImV4cCI6MjA3OTMwOTE4NH0.qzW2HtOhHgy87klkqtqdJDh9ZkWzL_BMBb-jMyO1h1E"
+    }
+  }
+}

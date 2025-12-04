@@ -1,0 +1,1 @@
+{"ast":null,"code":"import 'react-native-url-polyfill/auto';","map":{"version":3,"names":[],"sources":["C:/Users/himanshukumar05/Downloads/MilzullMobile/src/polyfills.ts"],"sourcesContent":["import 'react-native-url-polyfill/auto';\r\n"],"mappings":"AAAA,OAAO,gCAAgC","ignoreList":[]},"metadata":{},"sourceType":"module","externalDependencies":[]}
